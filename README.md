@@ -1,4 +1,3 @@
-# e60pHOOD Launcher
 <div align="center">
 
   <img src="docs/banner-community.svg" alt="e60pHOOD Community Banner" width="100%" />
@@ -22,35 +21,33 @@
 
   <p>
     <a href="https://github.com/spidy74/e60phood/releases/download/v1.0.0-community/app-community-release.apk">
-      <strong>Download APK (v1.0.0-community)</strong>
+      <strong>⚡ Download APK (v1.0.0-community)</strong>
     </a>
     &nbsp;•&nbsp;
     <a href="docs/RELEASE_COMMUNITY.md">Release Notes</a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/spidy74/e60phood/issues">Report a Bug</a>
+    <a href="https://github.com/spidy74/e60phood/issues">Report an Issue</a>
   </p>
 
 </div>
 
 ---
 
-## Screenshots & Preview
-
-> Drop your device screenshots into `docs/screenshots/` and replace the filenames below.
+## 📱 Screenshots & Preview
 
 <div align="center">
   <table>
     <tr>
       <td align="center">
-        <img src="docs/screenshots/home.png" alt="Home Screen" width="240" /><br />
+        <img src="docs/screenshots/home.png" alt="Home Screen" width="250" /><br />
         <sub><strong>Frosted Glass Home Screen</strong></sub>
       </td>
       <td align="center">
-        <img src="docs/screenshots/drawer.png" alt="App Drawer" width="240" /><br />
+        <img src="docs/screenshots/drawer.png" alt="App Drawer" width="250" /><br />
         <sub><strong>Wallpaper-Reactive Drawer</strong></sub>
       </td>
       <td align="center">
-        <img src="docs/screenshots/battery-sheet.png" alt="Cybert Battery Sheet" width="240" /><br />
+        <img src="docs/screenshots/battery-sheet.png" alt="Cybert Battery Sheet" width="250" /><br />
         <sub><strong>Cybert Battery Saver Sheet</strong></sub>
       </td>
     </tr>
@@ -59,7 +56,7 @@
 
 ---
 
-## Features
+## ✨ Features
 
 - **Frosted Glass Aesthetic** — Adaptive pyramid emblem icon, live translucent surfaces, and customizable transparency.
 - **Wallpaper-Reactive App Drawer** — Clean glass backing with optional custom drawer wallpaper and per-app icon/label customization.
@@ -73,7 +70,7 @@
 
 ---
 
-## Installation
+## 🚀 Installation
 
 1. Go to the **[v1.0.0-community Release Page](https://github.com/spidy74/e60phood/releases/tag/v1.0.0-community)**.
 2. Download **`app-community-release.apk`**.
@@ -82,7 +79,7 @@
 
 ---
 
-## Community vs. Pro
+## 🤝 Community vs. Pro
 
 | Feature | Community (GitHub) | Pro (Play Store) |
 | :--- | :---: | :---: |
@@ -95,11 +92,9 @@
 
 ---
 
-## Feedback & Issues
+## 💬 Feedback & Issues
 
 Found a bug or want to request a feature? Open an issue on the [Issues tab](https://github.com/spidy74/e60phood/issues) with:
 - Device model & Android version
 - Screenshot or screen recording (if visual)
 - Steps to reproduce
-
-Official page, bug tracker, and privacy policy for **e60pHOOD**.
